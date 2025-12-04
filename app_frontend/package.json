@@ -1,0 +1,17 @@
+{
+  "name": "openings-app",
+  "version": "1.0.0",
+  "description": "Openings Platform - 移动端应用",
+  "main": "main.js",
+  "scripts": {
+    "dev": "uniapp-cli dev",
+    "build": "uniapp-cli build"
+  },
+  "keywords": [
+    "uni-app",
+    "openings",
+    "mobile"
+  ],
+  "author": "",
+  "license": "MIT"
+}

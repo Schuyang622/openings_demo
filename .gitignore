@@ -1,0 +1,223 @@
+# Openings Platform - 统一 .gitignore
+# 包含：后端（Python/FastAPI）、PC前端（Vue3/Vite）、移动端（uni-app）
+
+# ==================== 通用文件 ====================
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE 和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+.hbuilderx/
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+*.cache
+
+# ==================== 后端 (Python/FastAPI) ====================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyCharm
+.idea/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+*.env
+
+# 数据库
+*.db
+*.sqlite
+*.sqlite3
+
+# 日志文件
+backend/logs/
+*.log
+
+# 上传文件
+backend/uploads/
+backend/static/uploads/
+
+# ==================== PC前端 (Vue3/Vite) ====================
+
+# 依赖
+pc_frontend/node_modules/
+pc_frontend/.pnp
+pc_frontend/.pnp.js
+
+# 构建产物
+pc_frontend/dist/
+pc_frontend/dist-ssr/
+pc_frontend/build/
+
+# 测试覆盖率
+pc_frontend/coverage/
+
+# 环境变量
+pc_frontend/.env
+pc_frontend/.env.local
+pc_frontend/.env.*.local
+
+# Vite
+pc_frontend/.vite/
+
+# 编辑器目录和文件
+pc_frontend/.vscode/*
+!pc_frontend/.vscode/extensions.json
+pc_frontend/.idea/
+pc_frontend/*.suo
+pc_frontend/*.ntvs*
+pc_frontend/*.njsproj
+pc_frontend/*.sln
+pc_frontend/*.sw?
+
+# ==================== 移动端 (uni-app) ====================
+
+# 依赖
+app_frontend/node_modules/
+app_frontend/.pnp
+app_frontend/.pnp.js
+
+# 构建产物
+app_frontend/unpackage/
+app_frontend/dist/
+app_frontend/build/
+
+# 环境变量
+app_frontend/.env
+app_frontend/.env.local
+
+# HBuilderX
+app_frontend/.hbuilderx/
+
+# 小程序
+app_frontend/.tea/
+
+# uni-app 编译缓存
+app_frontend/.sourcemap/
+
+# ==================== 数据库 ====================
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 数据库备份
+*.sql.backup
+*.dump
+
+# ==================== 文档和笔记 ====================
+
+# 临时文档
+*.draft
+*.wip
+NOTES.md
+TODO.private.md
+
+# ==================== 其他 ====================
+
+# 压缩文件
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# 证书和密钥
+*.pem
+*.key
+*.cert
+*.crt
+id_rsa*
+*.ppk
+
+# 配置文件（包含敏感信息）
+config.local.*
+secrets.*
+
+# 测试数据
+test_data/
+fixtures/
+
+# 性能分析
+*.prof
+
+# ==================== 特殊保留 ====================
+
+# 保留某些文件
+!.gitkeep
+!.env.example
+!README.md
+
+# ==================== 项目特定 ====================
+
+# 临时脚本
+temp_*.py
+temp_*.js
+temp_*.sh
+temp_*.bat
+
+# 开发笔记
+DEV_NOTES.md
+SCRATCH.md
+
